@@ -3,13 +3,6 @@
   "manifest_version": "1.0",
   "mods": [
     {
-      "id": "agred",
-      "name": "AGRED Skin",
-      "version": "1.0.0",
-      "description": "AGRED GTA SA Skin Mod",
-      "download_url": "https://github.com/Serverwan/PANZZ-CLIENT-MODS/releases/download/panz/AGRED.zip",
-      "type": "skin",
-      "enabled": true
     }
   ]
 }
