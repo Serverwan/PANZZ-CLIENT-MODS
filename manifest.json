@@ -1,37 +1,5 @@
-
 {
   "app_name": "PANZZ CLIENT",
   "manifest_version": "1.0",
-  "mods": [
-    {
-      "id": "hd-skin",
-      "name": "HD Skin",
-      "version": "1.0.0",
-      "file": "HD-SKIN.zip",
-      "download_url": "GITHUB_RELEASE_ASSET_URL",
-      "sha256": "REPLACE_WITH_SHA256",
-      "enabled": true,
-      "auto_update": true
-    },
-    {
-      "id": "vehicle-pack",
-      "name": "Vehicle Pack",
-      "version": "1.0.0",
-      "file": "VEHICLE-PACK.zip",
-      "download_url": "GITHUB_RELEASE_ASSET_URL",
-      "sha256": "REPLACE_WITH_SHA256",
-      "enabled": true,
-      "auto_update": true
-    },
-    {
-      "id": "weapon-sound",
-      "name": "Weapon Sound",
-      "version": "1.0.0",
-      "file": "WEAPON-SOUND.zip",
-      "download_url": "GITHUB_RELEASE_ASSET_URL",
-      "sha256": "REPLACE_WITH_SHA256",
-      "enabled": true,
-      "auto_update": true
-    }
-  ]
+  "mods": []
 }
